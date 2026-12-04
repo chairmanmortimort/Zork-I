@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Version-3 object tree (ported from Zplet's ZObjectTree3). */
 class ZObjectTree3(zm: ZMachine) : ZObjectTree(zm) {

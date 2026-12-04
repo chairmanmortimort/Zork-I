@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** IFF chunk descriptor (ported from Zplet). */
 class IFFChunkInfo {

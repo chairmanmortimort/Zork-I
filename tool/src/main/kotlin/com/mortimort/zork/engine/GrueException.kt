@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Thrown when the Z-code is somehow messed up (Zplet port). */
 class GrueException : RuntimeException {

@@ -1,4 +1,4 @@
-package com.thelightphone.zork
+package com.mortimort.zork
 
 import androidx.compose.runtime.*
 import com.thelightphone.sdk.LightViewModel

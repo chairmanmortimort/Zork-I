@@ -1,14 +1,14 @@
-package com.thelightphone.zork
+package com.mortimort.zork
 
-import com.thelightphone.zork.engine.ZMachine3
-import com.thelightphone.zork.engine.ZScreen
-import com.thelightphone.zork.engine.ZState
-import com.thelightphone.zork.engine.ZStatus
+import com.mortimort.zork.engine.ZMachine3
+import com.mortimort.zork.engine.ZScreen
+import com.mortimort.zork.engine.ZState
+import com.mortimort.zork.engine.ZStatus
 import java.io.File
 
 /**
  * Thin Kotlin wrapper around the Z-machine interpreter in
- * com.thelightphone.zork.engine (a Kotlin port of the Zplet engine).
+ * com.mortimort.zork.engine (a Kotlin port of the Zplet engine).
  * Drives the story and exposes plain String I/O so the Light UI never touches
  * engine internals.
  *

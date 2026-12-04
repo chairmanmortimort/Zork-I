@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Z-machine colour constants (Zplet port). */
 object ZColor {

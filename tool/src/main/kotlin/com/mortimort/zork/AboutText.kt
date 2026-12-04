@@ -1,4 +1,4 @@
-package com.thelightphone.zork
+package com.mortimort.zork
 
 /** Static content shown on the About page. */
 object AboutText {

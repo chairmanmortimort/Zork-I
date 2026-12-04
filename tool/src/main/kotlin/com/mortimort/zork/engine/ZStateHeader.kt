@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Header used by save states (ported from Zplet's ZStateHeader). */
 class ZStateHeader(memory_image: ByteArray) : ZHeader() {

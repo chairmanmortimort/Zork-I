@@ -1,10 +1,9 @@
-package com.thelightphone.zork
+package com.mortimort.zork
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.text.input.rememberTextFieldState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -15,7 +14,7 @@ import com.thelightphone.sdk.InitialScreen
 import com.thelightphone.sdk.LightScreen
 import com.thelightphone.sdk.SealedLightActivity
 import com.thelightphone.sdk.SimpleLightScreen
-import com.thelightphone.sdk.rememberKeyboardOptions
+import com.thelightphone.sdk.textentry.LightTextEditResult
 import com.thelightphone.sdk.ui.*
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -95,9 +94,16 @@ class ZorkScreen(sealedActivity: SealedLightActivity) :
                     value = state.input,
                     placeholder = "Tap to type a command",
                     onClick = {
-                        navigateTo(
-                            screenFactory = { activity -> ZorkInputScreen(activity, state.input) },
-                            resultCallback = { result: String? -> result?.let { viewModel.submit(it) } },
+                        editText(
+                            title = "Command",
+                            text = state.input,
+                            singleLine = true,
+                            submitLabel = "ENTER",
+                            onResult = { result ->
+                                if (result is LightTextEditResult.Submitted) {
+                                    viewModel.submit(result.text.trim())
+                                }
+                            },
                         )
                     },
                     modifier = Modifier
@@ -105,33 +111,6 @@ class ZorkScreen(sealedActivity: SealedLightActivity) :
                         .padding(horizontal = 2f.gridUnitsAsDp(), vertical = 1f.gridUnitsAsDp()),
                 )
             }
-        }
-    }
-}
-
-/**
- * Full-screen LP3 keyboard editor for a single Zork command. Returns the typed
- * text (or null on back) via the screen result.
- */
-class ZorkInputScreen(
-    sealedActivity: SealedLightActivity,
-    private val initial: String,
-) : SimpleLightScreen<String>(sealedActivity) {
-
-    @Composable
-    override fun Content() {
-        val colors by LightThemeController.colors.collectAsState()
-        val state = rememberTextFieldState(initial)
-        val keyboardOptionsFlow = rememberKeyboardOptions()
-        LightTheme(colors = colors) {
-            LightTextInputEditor(
-                title = "Command",
-                state = state,
-                keyboardOptionsFlow = keyboardOptionsFlow,
-                onSubmit = { result: CharSequence -> goBack(result.toString().trim()) },
-                onBack = { goBack(null) },
-                modifier = Modifier.background(LightThemeTokens.colors.background),
-            )
         }
     }
 }

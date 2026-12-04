@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Version-3 header (ported from Zplet's ZHeader3). */
 class ZHeader3(memory_image: ByteArray) : ZHeader() {

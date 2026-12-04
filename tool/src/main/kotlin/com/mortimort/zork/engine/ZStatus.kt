@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Status-line model (ported from Zplet's ZStatus). */
 class ZStatus {

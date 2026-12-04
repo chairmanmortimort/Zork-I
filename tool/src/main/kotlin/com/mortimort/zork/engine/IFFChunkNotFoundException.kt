@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Thrown when an expected IFF chunk is missing (ported from Zplet). */
 class IFFChunkNotFoundException : Exception {

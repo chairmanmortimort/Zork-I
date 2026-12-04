@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Dictionary / lexer (ported from Zplet's ZDictionary). */
 abstract class ZDictionary {

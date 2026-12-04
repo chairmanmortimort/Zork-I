@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Z-machine header access (ported from Zplet's ZHeader). */
 abstract class ZHeader {

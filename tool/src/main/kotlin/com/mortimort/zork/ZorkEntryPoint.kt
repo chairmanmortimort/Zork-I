@@ -1,4 +1,4 @@
-package com.thelightphone.zork
+package com.mortimort.zork
 
 import com.thelightphone.sdk.EntryPoint
 import com.thelightphone.sdk.LightEntryPoint

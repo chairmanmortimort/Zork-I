@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 internal class NoSuchKeyException : Exception {
     constructor() : super()

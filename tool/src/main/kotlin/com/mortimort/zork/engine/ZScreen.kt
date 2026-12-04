@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Text screen / output buffer (ported from Zplet's ZScreen). */
 open class ZScreen {

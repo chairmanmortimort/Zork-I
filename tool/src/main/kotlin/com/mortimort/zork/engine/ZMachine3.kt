@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Version-3 machine (ported from Zplet's ZMachine3). */
 class ZMachine3(screen: ZScreen, status_line: ZStatus, memory_image: ByteArray) : ZMachine(screen, status_line, memory_image) {

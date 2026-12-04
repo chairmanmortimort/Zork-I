@@ -1,4 +1,4 @@
-package com.thelightphone.zork.engine
+package com.mortimort.zork.engine
 
 /** Version-3 dictionary (ported from Zplet's ZDictionary3). */
 class ZDictionary3(private val zm: ZMachine, dict_address: Int) : ZDictionary() {
